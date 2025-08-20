@@ -1,2 +1,10 @@
-# crypto-notes-vafa_crypto
-Personal notes on blockchain, Web3, nodes, and airdrop hunting. یادداشت‌های شخصی درباره بلاکچین، Web3، نودها و ایردراپ هانتینگ. credit : crypto_vafa 🚀📈
+# Crypto Notes
+Personal notes on blockchain, nodes, and Web3.
+
+## Topics
+- What is a node?
+- Docker basics for blockchain
+- Airdrop hunting tips
+- Rug-pull detection methods
+
+credit: vafa_crypto
